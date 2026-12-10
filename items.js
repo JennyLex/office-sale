@@ -20,9 +20,9 @@ const ITEMS=[
 
 {id:'m4',cat:'mon',n:'ASUS ROG Strix XG279CNS',sp:['27", Full HD, Fast IPS, 380 Hz','0.3 ms, DisplayHDR 400, G-Sync compatible','USB-C, HDMI 2.1, DisplayPort 1.4 — gaming'],y:'2025',nw:'~1,680 zł',pln:1100,url:'https://rog.asus.com/monitors/27-to-31-5-inches/rog-strix-xg279cns',p:['534a400b']},
 
-{id:'m5',cat:'mon',n:'Dell 27 Plus S2725DC',sp:['27", QHD 2560×1440, IPS','USB-C with laptop charging','Built-in speakers, white body'],y:'2025',nw:'~950–1,160 zł',pln:700,url:'https://www.rtings.com/monitor/reviews/dell/s2725dc',p:['142a7067']},
+{id:'m5',cat:'mon',n:'Dell 27 Plus S2725DC',sp:['27", QHD 2560×1440, IPS, 144 Hz','USB-C with laptop charging','Built-in speakers, white body'],y:'2025',nw:'~950–1,160 zł',pln:700,url:'https://www.rtings.com/monitor/reviews/dell/s2725dc',p:['142a7067']},
 
-{id:'m9',cat:'mon',n:'Dell 27 Plus S2725DC',sp:['27", QHD 2560×1440, IPS','USB-C with laptop charging','Built-in speakers, white body'],y:'2025',nw:'~950–1,160 zł',pln:700,url:'https://www.rtings.com/monitor/reviews/dell/s2725dc',p:['3f47979f']},
+{id:'m9',cat:'mon',n:'Dell 27 Plus S2725DC',sp:['27", QHD 2560×1440, IPS, 144 Hz','USB-C with laptop charging','Built-in speakers, white body'],y:'2025',nw:'~950–1,160 zł',pln:700,url:'https://www.rtings.com/monitor/reviews/dell/s2725dc',p:['3f47979f']},
 
 {id:'m7',cat:'mon',n:'Dell UltraSharp U2720Q',sp:['27", 4K 3840×2160, IPS','USB-C with laptop charging, USB hub','Pro UltraSharp series, fully adjustable stand'],y:'2020',nw:'~1,900 zł refurbished',pln:1300,url:'https://rtings.com/monitor/reviews/dell/ultrasharp-u2720q',p:['16fe2322']},
 
