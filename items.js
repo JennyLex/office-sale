@@ -30,8 +30,6 @@ const ITEMS=[
 
 {id:'m12',cat:'mon',n:'Dell S2722DC',sp:['27", QHD 2560×1440, IPS, 75 Hz','USB-C with laptop charging','Built-in speakers, height-adjustable'],y:'2021',nw:'~1,000 zł',pln:550,url:'https://www.dell.com/en-in/shop/dell-27-usb-c-monitor-s2722dc/apd/210-bccz/monitors-monitor-accessories',p:['c8f9ff4a']},
 
-{id:'m8',cat:'mon',n:'HP OMEN 27"',sp:['27", gaming','Height-adjustable stand'],y:'',nw:'',pln:600,note:'Exact model to be confirmed',p:['d7bb9ac6','fe16476f']},
-
 {id:'imac',cat:'other',n:'iMac 24" M1, blue',sp:['Apple M1, 16 GB memory, 1 TB SSD','24" 4.5K Retina display','macOS Tahoe, fully updated'],y:'2021',nw:'current iMac from ~8,000 zł',pln:3800,url:'https://support.apple.com/en-au/111895',p:['5bd17522']},
 
 {id:'ps5',cat:'other',n:'PlayStation 5 Slim Digital, 1 TB',sp:['Digital Edition — no disc drive','1 TB SSD','Original box'],y:'2025',nw:'~2,700 zł',pln:1700,st:'sold',url:'https://direct.playstation.com/en-us/consoles/console/playstation5-digital-edition-console.3006647',p:['4aaaf0b1','910164fc']},
