@@ -34,7 +34,7 @@ const ITEMS=[
 
 {id:'imac',cat:'other',n:'iMac 24" M1, blue',sp:['Apple M1, 16 GB memory, 1 TB SSD','24" 4.5K Retina display','macOS Tahoe, fully updated'],y:'2021',nw:'current iMac from ~8,000 zł',pln:3800,url:'https://support.apple.com/en-au/111895',p:['5bd17522']},
 
-{id:'ps5',cat:'other',n:'PlayStation 5 Slim Digital, 1 TB',sp:['Digital Edition — no disc drive','1 TB SSD','Original box'],y:'2025',nw:'~2,700 zł',pln:1700,url:'https://direct.playstation.com/en-us/consoles/console/playstation5-digital-edition-console.3006647',p:['4aaaf0b1','910164fc']},
+{id:'ps5',cat:'other',n:'PlayStation 5 Slim Digital, 1 TB',sp:['Digital Edition — no disc drive','1 TB SSD','Original box'],y:'2025',nw:'~2,700 zł',pln:1700,st:'sold',url:'https://direct.playstation.com/en-us/consoles/console/playstation5-digital-edition-console.3006647',p:['4aaaf0b1','910164fc']},
 
 {id:'fridge',cat:'other',n:'MPM beverage cooler, glass door',sp:['About 90 L, about 83 cm tall','Glass door, wire shelves','Perfect condition'],y:'',nw:'similar MPM ~1,000 zł',pln:550,note:'Exact model to be confirmed',url:'https://www.euro.com.pl/witryny-chlodnicze/mpm-91-vt-21-83cm.bhtml',ul:'Similar model',p:['548c5763']},
 

@@ -62,7 +62,10 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 <style>
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px}
 .c{background:var(--card);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;position:relative}
-.c.sold{opacity:.55}
+.c.sold .sc{filter:grayscale(1) brightness(.75)}
+.c.sold .tag{background:#d9dde2}.c.sold .tag b,.c.sold .tag small{text-decoration:line-through;text-decoration-thickness:2px;opacity:.7}
+.c.sold .nm,.c.sold .sp,.c.sold .meta,.c.sold .lnk{opacity:.55}
+.soldband{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%) rotate(-6deg);background:#c8102e;color:#fff;text-align:center;font-weight:800;font-size:clamp(20px,3vw,26px);letter-spacing:.02em;padding:8px 0;box-shadow:0 3px 12px rgba(0,0,0,.35);pointer-events:none}
 .ph{position:relative}
 .sc{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;aspect-ratio:4/3;background:#000}
 .sc::-webkit-scrollbar{display:none}
@@ -122,14 +125,15 @@ const rate=()=>{const r=+set.rate;return r>0?r:DEF.rate};
 function render(){
   const R=rate();
   let list=ITEMS.filter(it=>f==='all'||(f==='avail'?cur(it).st==='avail':it.cat===f));
-  if(sort!=='def')list=[...list].sort((a,b)=>(cur(a).pln-cur(b).pln)*(sort==='asc'?1:-1));
+  list=[...list].sort((a,b)=>(cur(a).st==='sold')-(cur(b).st==='sold'));
+  if(sort!=='def')list=[...list].sort((a,b)=>((cur(a).st==='sold')-(cur(b).st==='sold'))||(cur(a).pln-cur(b).pln)*(sort==='asc'?1:-1));
   $('grid').innerHTML=list.map(it=>{
     const c=cur(it),usd=c.pln/R,ph=it.p;
     const imgs=ph.map((p,i)=>`<button data-img="img/${p}.jpg" aria-label="${esc(it.n)}, photo ${i+1}"><img src="img/${p}.jpg" alt="" loading="lazy"></button>`).join('');
     return `<article class="c${c.st==='sold'?' sold':''}" data-id="${it.id}"><div class="ph"><div class="sc">${imgs}</div>
       ${ph.length>1?`<button class="nav p" data-dir="-1" aria-label="Previous photo">‹</button><button class="nav n" data-dir="1" aria-label="Next photo">›</button><div class="dots">${ph.length} photos</div>`:''}
       <div class="tag"><b>${fmt(c.pln)} zł</b><small>≈ $${fmt(usd)}</small></div>
-      ${c.st!=='avail'?`<div class="st">${ST[c.st]}</div>`:''}</div>
+      ${c.st==='res'?`<div class="st">${ST[c.st]}</div>`:''}${c.st==='sold'?`<div class="soldband">SOLD</div>`:''}</div>
       <div class="bd"><div class="nm">${esc(it.n)}</div><ul class="sp">${it.sp.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>
       ${it.note?`<div class="note">${esc(it.note)}</div>`:''}
       ${it.url?`<a class="lnk" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.ul||'View product')} ↗</a>`:''}
